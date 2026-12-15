@@ -45,3 +45,11 @@ details p { margin-top: 6px; }
 details p b { color: var(--jaune); }
 .galerie { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
 .galerie img { width: 100px; height: auto; border-radius: 12px; border: 1px solid var(--ligne); display: block; }
+/* Mini-défi des pages « joueurs passés par X et Y » (15 déc. 2026, tools/site/pages_duos.py) */
+[hidden] { display: none !important; }
+button.bouton { width: 100%; border: 0; cursor: pointer; }
+button.bouton.second { border: 1.5px solid var(--ligne); }
+#defi { display: flex; flex-direction: column; gap: 10px; }
+.champ { width: 100%; background: var(--nuit); color: var(--craie); border: 1.5px solid var(--cyan); border-radius: 14px; padding: 14px 16px; font: 600 18px var(--texte); }
+.champ::placeholder { color: var(--texte3); }
+#defi-fin { margin-top: 10px; color: var(--jaune); font-weight: 600; }
